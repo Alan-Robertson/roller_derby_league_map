@@ -396,7 +396,7 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": "https://web.archive.org/web/20141029185110/http://www.rollerderbyau.net/league/beaudesert-storm-roller-derby/",
+	"link": "https://www.facebook.com/BeaudesertStormRollerDerbyLeague/",
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
@@ -880,7 +880,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "cairns.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1829,18 +1829,18 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
-	"name": "Golburn Valley Roller Derby",
+	"name": "Goulburn Valley Roller Derby",
 	"coordinates": [145.396878, -36.391515],
 	"country": null,
 	"disbanded": null,
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": null,
+	"link": "https://www.facebook.com/GVRollerDerby/",
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "goulburn_valley.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3216,7 +3216,7 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": null,
+	"link": "https://www.facebook.com/NewEnglandRollerDerbyLeague/",
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
@@ -3362,7 +3362,7 @@ league_data=[{
 	"name": "North Brisbane Warriors",
 	"coordinates": [153.010541, -27.37249],
 	"country": null,
-	"disbanded": null,
+	"disbanded": true,
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
@@ -3415,7 +3415,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://flattrackstats.com/teams/north-east-roller-derby/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "north_east.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3437,7 +3437,7 @@ league_data=[{
 	"name": "North West Roller Derby",
 	"coordinates": [118.592632, -20.316243],
 	"country": null,
-	"disbanded": null,
+	"disbanded": true,
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
@@ -3576,7 +3576,7 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": null,
+	"link": "https://oberonrollerderby.wixsite.com/ordlinc",
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
@@ -3850,7 +3850,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "phoenix_fury.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -4101,11 +4101,11 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": "https://www.flattrackstats.com/teams/reef-city-rollergirls/",
+	"link": "http://www.reefcityrollergirls.com/",
 	"link_2": null,
-	"fts_link": "http://www.reefcityrollergirls.com/",
+	"fts_link": "https://www.flattrackstats.com/teams/reef-city-rollergirls/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "reef_city.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5005,7 +5005,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/tableland-roller-derby/",
 	"fts_rank": null,
-	"logo_path": "tableland.png",
+	"logo_path": "tableland.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5050,7 +5050,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "tamworth.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5905,7 +5905,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "wimmera.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
