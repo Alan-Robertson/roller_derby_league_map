@@ -153,20 +153,39 @@
                 league.icon = open_disbanded_icon;
             }
 
+            links = "<div>"
+            if (league.link != null)
+            {
+                 links += "<br><a href=" + league.link + ">Website</a></br>"
+            } 
+            if (league.fts_link != null)
+            {
+                 links += "<br><a href=" + league.fts_link + ">Flat Track Stats</a></br>" 
+            } 
+            links += "</div>"
+            league.links = links
+
+
             if (league.logo_path != null){
                 league_markers.push(
                      L.marker([league.coordinates[1], league.coordinates[0]], {icon: league.icon} ).addTo(map).bindPopup(
-                         '<br>' + 
-                         '<br><img src="./data/logos/' + league.logo_path + '" height=128" margin-left=auto margin-right=auto display="block"></br>' + 
+                         '<div>' + 
+                         '<div><img src="./data/logos/' + league.logo_path + '" height=128" margin-left=auto margin-right=auto display="block"></div>' + 
                          '<br><b>' + league.name + '</b></br>'
-                         + '</br>'
+                         + league.links
+                         + '</div>'
                      )
                  );
 
             } else {
                 league_markers.push(
-                     L.marker([league.coordinates[1], league.coordinates[0]], {icon: league.icon} ).addTo(map).bindPopup('<b>' + league.name + '</b>')
-                 );
+                     L.marker([league.coordinates[1], league.coordinates[0]], {icon: league.icon}).addTo(map).bindPopup(
+                "<div>" +
+                "<b>" + league.name + "</b>"
+                + league.links
+                + "</div>"
+                )
+                );
             }
         }
         var lg_markers = L.layerGroup(league_markers);
