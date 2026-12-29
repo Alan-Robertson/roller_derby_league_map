@@ -46,15 +46,17 @@
     <script>
 
         var map = L.map('map', {
-            center: [0,20],
+            center: [15,140],
             zoom: 3,
             minZoom:2,
+            worldCopyJump: true,
+            maxBoundsViscosity: 1	
         });
 
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}', {
             attribution: 'Tiles &copy; Esri &mdash; National Geographic, Esri, DeLorme, NAVTEQ, UNEP-WCMC, USGS, NASA, ESA, METI, NRCAN, GEBCO, NOAA, iPC',
             minZoom: 2,
-            maxZoom: 10 
+            maxZoom: 10, 
         }).addTo(map);
 
 
@@ -86,6 +88,7 @@
             iconAnchor: [icon_initial_width * icon_scaling * 0.5, icon_initial_height * icon_scaling],
             popupAnchor: [0, - 2 / 3 * icon_scaling * icon_initial_height]})
 
+        
         var league_markers = [];
         for (league_idx in league_data) {
             league = league_data[league_idx];
@@ -130,7 +133,43 @@
                 );
             }
         }
+
+
+        
+        // Duplicate markers for world offset
         var lg_markers = L.layerGroup(league_markers);
+        var positive_jump_markers = [];
+        var negative_jump_markers = [];
+        var jump_offset = 360;
+        
+        for (marker_idx in lg_markers._layers) {
+            if ((marker_idx != 'options') && (marker_idx != '_layers')) {
+                marker = lg_markers._layers[marker_idx];
+
+                var marker_icon = open_icon;
+                // This should just be a hashmap
+                if (marker._icon.src.includes('disbanded')) {
+                    marker_icon = open_disbanded_icon;
+                }
+        
+                // Proxied copy constructor
+                positive_jump_markers.push(
+                    L.marker(
+                        [marker._latlng.lat, marker._latlng.lng + jump_offset], 
+                        {icon: marker_icon}
+                ).addTo(map).bindPopup(marker._popup._content));
+
+                // Proxied copy constructor
+                negative_jump_markers.push(
+                    L.marker(
+                        [marker._latlng.lat, marker._latlng.lng - jump_offset], 
+                        {icon: marker_icon},
+                ).addTo(map).bindPopup(marker._popup._content));
+
+            }
+        }
+        var lg_markers_positive = L.layerGroup(positive_jump_markers);
+        var lg_markers_negative = L.layerGroup(negative_jump_markers);
 
     </script>
   </body>
