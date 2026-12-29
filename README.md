@@ -19,3 +19,14 @@ Data fields are WIP, but
 
 Several league maps have been constructed before, most eventually fall to inactivity.     
 In this eventuality the project can be forked.  
+
+## Licence 
+
+All the real work in this project is based on other people's libraries and efforts - namely leaflet for the map National Geographic for the tileset, and the various people who have run leagues and designed logos. The licence for these works self-evidently remains with the appropriate holders, I've merely scraped them, under what I hope to be fair use.
+
+
+Any work in this repo that is my on should be considered to be dual licensed under a WTFPL licence or a Fair licence, reproduced below. 
+
+Usage of the works is permitted provided that this instrument is retained with the works, so that any entity that uses the works is notified of this instrument.
+
+DISCLAIMER: THE WORKS ARE WITHOUT WARRANTY.
