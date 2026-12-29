@@ -2755,7 +2755,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "katherine.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
