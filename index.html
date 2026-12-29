@@ -46,10 +46,9 @@
     <script>
 
         var map = L.map('map', {
-            center: [0,0],
+            center: [0,20],
             zoom: 3,
-            maxZoom:3,
-            worldCopyJump: true,
+            minZoom:2,
         });
 
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}', {
