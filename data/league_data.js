@@ -299,6 +299,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Bangkok Roller Derby",
+	"coordinates": [100.482703, 13.730756],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://web.archive.org/web/20260916112912/https://bangkokrollerderby.weebly.com/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "bangkok.jpeg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Barnsley Black Heart Rollers",
 	"coordinates": [-1.480931, 53.553067],
 	"country": null,
@@ -434,6 +449,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Beijing Roller Derby",
+	"coordinates": [116.356149, 39.881316],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://beijingrollerderby.tumblr.com/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "beijing.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Belfast Mens Roller Derby",
 	"coordinates": [-5.994288, 54.618095],
 	"country": null,
@@ -551,6 +581,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/blackpool-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "292804177_456270559834755_7919399403879583440_n.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Blackwater Roll Her Derby",
+	"coordinates": [148.885701, -23.57917],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://blackwater-roll-her-derby.blogspot.com/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "blackwater.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1034,6 +1079,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Central Coast Roller Girls",
+	"coordinates": [151.473347, -33.075117],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://web.archive.org/web/20150228021551/https://centralcoastrollergirls.com.au/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "central_coast_roller_girls.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Central Highlands Derby Dolls",
 	"coordinates": [148.157913, -23.524769],
 	"country": null,
@@ -1217,7 +1277,7 @@ league_data=[{
 	"name": "Copper Coast Roller Derby",
 	"coordinates": [137.62819, -33.922501],
 	"country": null,
-	"disbanded": null,
+	"disbanded": true,
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
@@ -1664,6 +1724,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Emerald Roller Girls",
+	"coordinates": [148.23949, -23.63549],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": null,
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "emerald_roller_girls.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Essex Roller Derby",
 	"coordinates": [0.473008, 51.737089],
 	"country": null,
@@ -2065,7 +2140,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "gimpie.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2336,6 +2411,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Hong Kong Roller Derby League",
+	"coordinates": [114.17507, 22.308094],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/hongkongrollerderby/",
+	"link_2": null,
+	"fts_link": "https://www.flattrackstats.com/teams/hong-kong-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "hong_kong.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2770,7 +2860,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/lil-adelaide-rollers/",
 	"fts_rank": null,
-	"logo_path": "lil&#x27;adelaide.png",
+	"logo_path": null,
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -4289,6 +4379,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Republic of Korea Derby",
+	"coordinates": [127.02782, 37.621226],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/ROKD2/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Resistance Roller Derby",
 	"coordinates": [-4.269182, 55.843226],
 	"country": null,
@@ -4799,6 +4904,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Savannah Roller Derby Club",
+	"coordinates": [145.424774, -17.011289],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/savannahrollerderby/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "savannah_mareebra.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Sein\u00e4joki Roller Derby",
 	"coordinates": [22.839834, 62.791485],
 	"country": null,
@@ -4826,6 +4946,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/severn-roller-torrent/",
 	"fts_rank": null,
 	"logo_path": "SRT-1_0.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Shanghai Roller Derby",
+	"coordinates": [121.383602, 31.084408],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://shanghairollerderby.tumblr.com/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "shanghai.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5339,7 +5474,7 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
-	"name": "Tasmania Mens roller Derby",
+	"name": "Tasmania Mens Roller Derby",
 	"coordinates": [147.244461, -42.660589],
 	"country": null,
 	"disbanded": true,
@@ -5516,6 +5651,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/toowoomba-city-rollers/",
 	"fts_rank": null,
 	"logo_path": "tcr.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Toowoomba Mens Roller Derby",
+	"coordinates": [151.948083, -27.609097],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/toowoombamens.rollerderby/about",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/toowoomba-mens-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "toowoombamens.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
