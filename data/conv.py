@@ -1,3 +1,7 @@
+'''
+    Converter helper for geojson and js
+'''
+import sys
 import json
 import requests
 
@@ -202,7 +206,7 @@ def load_pseudo_json(file_path) -> dict:
         leagues[league.name] = league 
     return leagues
 
-def dump_pseudojson(leagues, file_path):
+def dump_pseudo_json(leagues, file_path):
     ps = leagues_to_pseudo_json(leagues)
     file = open(file_path, 'w')
     file.write(ps)
@@ -236,4 +240,33 @@ def logo_from_fts(league):
         print("Failed to fetch logo: ", league.name)
     return
 
+
+def main(args):
+    if len(args) < 2:
+        print("Please provide an input geojson or js file")
+        return
+
+    file_path = sys.argv[1]
+    if file_path[-2:] == 'js':
+        leagues = load_pseudo_json(file_path)
+    elif file_path[-7:] == 'geojson':
+        leagues = load_geojson(file_path)
+        existing_leagues = load_pseudo_json('league_data.js')
+
+        for league in existing_leagues:
+            if league in leagues:
+                leagues[league] = existing_leagues[league].update(leagues[league])
+
+    else:
+        print("Argument should be a path to a geojson or js file")
+        return    
+
+    synch_logos(leagues)
+
+    dump_pseudo_json(leagues, 'league_data.js')
+    dump_geojson(leagues, 'data_out.geojson')
+
+
+if __name__ == '__main__':
+    main(sys.argv)
 

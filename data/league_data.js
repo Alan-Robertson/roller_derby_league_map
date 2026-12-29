@@ -254,6 +254,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Bad Rangers Poznan Roller Derby League",
+	"coordinates": [16.961175, 52.414482],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/badrangerspoznan/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/bad-rangers-poznan-roller-derby-league/",
+	"fts_rank": null,
+	"logo_path": "badrangers.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Bairn City Rollers",
 	"coordinates": [-3.818723, 56.012585],
 	"country": null,
@@ -670,7 +685,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/border-city-roller-derby/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "border.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -701,6 +716,36 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Brawln Matildas Roller Derby",
+	"coordinates": [138.865765, -35.056707],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": null,
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Breslau Rebels Roller Derby",
+	"coordinates": [17.037648, 51.112632],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/breslaurebels/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/breslau-rebels-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "breslau2.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -806,21 +851,6 @@ league_data=[{
 	"fts_link": "https://flattrackstats.com/teams/bunbury-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "bunbury.png",
-	"year_established": null,
-	"year_disbanded": null
-},{
-	"name": "Brawln Matildas Roller Derby",
-	"coordinates": [138.865765, -35.056707],
-	"country": null,
-	"disbanded": null,
-	"juniors": null,
-	"juniors_exclusive": null,
-	"wftda_exclusive": null,
-	"link": null,
-	"link_2": null,
-	"fts_link": null,
-	"fts_rank": null,
-	"logo_path": null,
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1046,6 +1076,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/cheshire-hellcats-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "Chester logo.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Chrome Sirens Roller Derby",
+	"coordinates": [18.637062, 54.341443],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/chromesirensrollerderby",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/chrome-sirens-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "gdansk.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1544,6 +1589,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Dust City Rollers",
+	"coordinates": [15.414236, 47.013176],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/dustcityrollers/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/dust-city-rollers/",
+	"fts_rank": null,
+	"logo_path": "dust.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "East Coast Roller Derby",
 	"coordinates": [153.393116, -27.911152],
 	"country": null,
@@ -1645,7 +1705,22 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/fair-city-rollers/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "fair.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Fearless Bruisers",
+	"coordinates": [11.40448, 47.251153],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.fearlessbruisers.at/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/fearless-bruisers-b/",
+	"fts_rank": null,
+	"logo_path": "fb.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1829,21 +1904,6 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
-	"name": "Goulburn Valley Roller Derby",
-	"coordinates": [145.396878, -36.391515],
-	"country": null,
-	"disbanded": null,
-	"juniors": null,
-	"juniors_exclusive": null,
-	"wftda_exclusive": null,
-	"link": "https://www.facebook.com/GVRollerDerby/",
-	"link_2": null,
-	"fts_link": null,
-	"fts_rank": null,
-	"logo_path": "goulburn_valley.jpeg",
-	"year_established": null,
-	"year_disbanded": null
-},{
 	"name": "Gold City Rollers",
 	"coordinates": [121.471014, -30.75756],
 	"country": null,
@@ -1886,6 +1946,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Goulburn Valley Roller Derby",
+	"coordinates": [145.396878, -36.391515],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/GVRollerDerby/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "goulburn_valley.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2054,6 +2129,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Hard Breakers Prague",
+	"coordinates": [14.458007, 50.069016],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/HardBreakersPrague/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/hard-breakers-prague/",
+	"fts_rank": null,
+	"logo_path": "logo_WhiteOnPink.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Harpies Roller Derby Milano",
 	"coordinates": [9.181897, 45.460688],
 	"country": null,
@@ -2096,6 +2186,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/hawkesburyhills-area-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "hard.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Headhunters Roller Derby Szczecin",
+	"coordinates": [14.54428, 53.428339],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/headhuntersrollerderbyszczecin",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/headhunters-roller-derby-szczecin/",
+	"fts_rank": null,
+	"logo_path": "stettin.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2261,6 +2366,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Ice Valley Rollergirls",
+	"coordinates": [12.78974, 47.323028],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": null,
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/ice-valley-rollergirls/",
+	"fts_rank": null,
+	"logo_path": "Ice Valley logo.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2711,6 +2831,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Linz Roller Derby",
+	"coordinates": [14.290914, 48.30245],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": null,
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/linz-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "steel.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3209,6 +3344,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Nepean Derby Dolls",
+	"coordinates": [150.665352, -33.748399],
+	"country": null,
+	"disbanded": true,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/nepeanderbydolls/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "nepean.jpeg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "New England Roller Derby League",
 	"coordinates": [150.916476, -31.13406],
 	"country": null,
@@ -3280,7 +3430,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/newcastle-roller-derby-uk/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "8af003812c891ad2e1b2215eb2365b8bd025b75b.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3610,7 +3760,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/okinawa-roller-derby/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "283d65_fd673d941c6142d1bbf645e1c6480f3e-mv2.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3640,7 +3790,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/orkney-roller-derby/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "orkney.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3959,6 +4109,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Prague City Roller Derby",
+	"coordinates": [14.425181, 50.091206],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/PragueCityRD",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/prague-city-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "prague-city-roller-derby.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Preston Roller Derby",
 	"coordinates": [-2.695994, 53.76277],
 	"country": null,
@@ -4154,6 +4319,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Riga Roller Derby",
+	"coordinates": [24.108163, 56.953279],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/RigaRollerDerby",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/riga-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "riga.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Rimini Roller Derby",
 	"coordinates": [12.566304, 44.056754],
 	"country": null,
@@ -4304,6 +4484,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Roller Derby Brno Freakshow",
+	"coordinates": [16.621536, 49.206863],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/RollerDerbyBrno/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/roller-derby-brno-freakshow/",
+	"fts_rank": null,
+	"logo_path": "brno_1.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Roller Derby Ljubljana",
 	"coordinates": [14.508968, 46.050789],
 	"country": null,
@@ -4311,11 +4506,26 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": null,
+	"link": "https://www.facebook.com/RollerDerbyLjubljana/",
 	"link_2": null,
-	"fts_link": null,
+	"fts_link": "https://flattrackstats.com/teams/roller-derby-ljubljana/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "ljubljana.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Roller Derby Luxembourg",
+	"coordinates": [6.132608, 49.616274],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/RollerDerbyLuxembourg/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/roller-derby-luxembourg/",
+	"fts_rank": null,
+	"logo_path": "lux.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -4529,6 +4739,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "SBG Knockouts",
+	"coordinates": [13.034779, 47.800597],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/sbgknockouts/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/sbg-knockouts/",
+	"fts_rank": null,
+	"logo_path": "salzburg.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "SWAT Roller Derby",
 	"coordinates": [-3.528244, 50.722555],
 	"country": null,
@@ -4646,6 +4871,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Smokin' Wheels Krakow Roller Derby",
+	"coordinates": [19.937766, 50.075857],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/smokinwheelskrakow/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/smokin-wheels-krakow-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "sw.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5009,6 +5249,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Tallin Roller Derby",
+	"coordinates": [24.747723, 59.437763],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/tallinnrollerderby/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/tallinn-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "69109143_3049537385063091_1007096365496401920_o.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Tampere Roller Derby",
 	"coordinates": [23.76962, 61.49627],
 	"country": null,
@@ -5066,6 +5321,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Tartu Roller Derby",
+	"coordinates": [26.722081, 58.378681],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/Tartu-Roller-Derby-331686066967827/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/tartu-roller-derby/",
+	"fts_rank": null,
+	"logo_path": "1511607_404636979672735_1100708860_n.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5230,7 +5500,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/tokyo-roller-derby/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "tokyo.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5579,6 +5849,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Vratislavia MadChix Roller Squad",
+	"coordinates": [19.085349, 52.671083],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/VMCRS/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/vratislavia-madchix-roller-squad/",
+	"fts_rank": null,
+	"logo_path": "madchix.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "V\u00e4ster\u00e5s Roller Derby",
 	"coordinates": [16.544388, 59.607511],
 	"country": null,
@@ -5684,6 +5969,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Warsaw Hellcats",
+	"coordinates": [21.040912, 52.187088],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/warsawrollerderby",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/warsaw-hellcats-roller-girls/",
+	"fts_rank": null,
+	"logo_path": "whc.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Wasa Roller Derby",
 	"coordinates": [21.626099, 63.094963],
 	"country": null,
@@ -5775,7 +6075,7 @@ league_data=[{
 	"year_disbanded": null
 },{
 	"name": "Western Sydney Rollers",
-	"coordinates": [150.734951, -33.75446],
+	"coordinates": [150.734943, -33.754339],
 	"country": null,
 	"disbanded": null,
 	"juniors": null,
@@ -5786,21 +6086,6 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/western-sydney-rollers/",
 	"fts_rank": null,
 	"logo_path": "western-sydney-rollers.png",
-	"year_established": null,
-	"year_disbanded": null
-},{
-	"name": "Nepean Derby Dolls",
-	"coordinates": [150.734951, -33.75446],
-	"country": null,
-	"disbanded": true,
-	"juniors": null,
-	"juniors_exclusive": null,
-	"wftda_exclusive": null,
-	"link": "https://www.facebook.com/nepeanderbydolls/",
-	"link_2": null,
-	"fts_link": null,
-	"fts_rank": null,
-	"logo_path": "nepean.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -5981,6 +6266,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/wood-gang-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "woodgang-master.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Worst Warsaw Derby Team",
+	"coordinates": [20.990157, 52.24399],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/WorstWarsawDerbyTeam",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/worst-warsaw-derby-team/",
+	"fts_rank": null,
+	"logo_path": "ww.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
