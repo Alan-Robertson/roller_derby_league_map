@@ -209,6 +209,36 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Ash Kickers Sigonella Derby League",
+	"coordinates": [14.986786, 37.481891],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/AshKickersSigonella",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Athens Rollaways",
+	"coordinates": [23.721896, 37.968253],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/AthensRollaways",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Auckland Roller Derby League",
 	"coordinates": [174.766262, -36.900145],
 	"country": null,
@@ -761,6 +791,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Brawl'n Matildas Roller Derby",
+	"coordinates": [138.630355, -34.962509],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/BrawlnMatildasRollerDerby",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "brawling_matildas.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -1919,6 +1964,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Gippsland Lakes Roller Derby",
+	"coordinates": [147.091098, -38.11691],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://web.archive.org/web/20221025094551/https://www.gippslandlakesrollerderby.com.au/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Gippsland Ranges Roller Derby",
 	"coordinates": [146.418617, -38.313659],
 	"country": null,
@@ -2429,6 +2489,36 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Horsham Roller Derby",
+	"coordinates": [142.203275, -36.71664],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/horshamrollerderby",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Hot Lava Rollers",
+	"coordinates": [115.203108, -8.612611],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/hotlavarollers/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "hot_lava_rollers.jpeg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Hot Wheel Roller Derby",
 	"coordinates": [-1.540543, 53.801259],
 	"country": null,
@@ -2609,6 +2699,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Kamikaze Badass",
+	"coordinates": [139.62775, 35.448665],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://kamikazebadassrdjpn.amebaownd.com/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/kamikaze-badass-roller-derby-japan/",
+	"fts_rank": null,
+	"logo_path": "KamikazeBadass.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Kapiti Coast Derby Crew",
 	"coordinates": [175.062744, -40.875572],
 	"country": null,
@@ -2666,6 +2771,21 @@ league_data=[{
 	"fts_link": "https://www.flattrackstats.com/teams/kent-roller-derby/",
 	"fts_rank": null,
 	"logo_path": "kent2.png",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Killa Geishas of Misawa",
+	"coordinates": [141.379986, 40.684183],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://misawakillageishas.weebly.com/",
+	"link_2": null,
+	"fts_link": "https://flattrackstats.com/teams/killa-geishas-of-misawa/",
+	"fts_rank": null,
+	"logo_path": "misawa.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2756,6 +2876,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Kyoto Roller Derby",
+	"coordinates": [135.758882, 34.995039],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/kyotorollerderbyjapan/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "kyoto.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2860,7 +2995,7 @@ league_data=[{
 	"link_2": null,
 	"fts_link": "https://www.flattrackstats.com/teams/lil-adelaide-rollers/",
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "lil&#x27;adelaide.png",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -2942,7 +3077,7 @@ league_data=[{
 	"name": "Little Brisbane Roller Girls",
 	"coordinates": [153.013947, -27.672795],
 	"country": null,
-	"disbanded": true,
+	"disbanded": "false",
 	"juniors": null,
 	"juniors_exclusive": true,
 	"wftda_exclusive": null,
@@ -3296,6 +3431,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Mornington Peninsular Roller Derby Club",
+	"coordinates": [145.050266, -38.224537],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://web.archive.org/web/20200220075151/http://mprdc.org.au/",
+	"link_2": null,
+	"fts_link": "https://www.flattrackstats.com/teams/mornington-peninsula-roller-derby-club/",
+	"fts_rank": null,
+	"logo_path": "MPRDC.jpg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -3735,7 +3885,7 @@ league_data=[{
 	"year_disbanded": null
 },{
 	"name": "Northern Rivers Roller Derby",
-	"coordinates": [153.575787, -28.635902],
+	"coordinates": [153.282534, -28.810409],
 	"country": null,
 	"disbanded": null,
 	"juniors": null,
@@ -4634,6 +4784,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Roller Derby Noumea",
+	"coordinates": [166.479939, -22.239306],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.youtube.com/@deathderbycrew8444/videos",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "noumea.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Roller Derby Padova",
 	"coordinates": [11.872544, 45.407017],
 	"country": null,
@@ -5474,7 +5639,7 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
-	"name": "Tasmania Mens Roller Derby",
+	"name": "Tasmania Mens roller Derby",
 	"coordinates": [147.244461, -42.660589],
 	"country": null,
 	"disbanded": true,
@@ -5621,6 +5786,21 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Tokyo Derby Dolls",
+	"coordinates": [139.63767, 35.697259],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/TDD.Coach.Danny",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "tokyo_derby_dolls.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -6269,6 +6449,21 @@ league_data=[{
 	"year_established": null,
 	"year_disbanded": null
 },{
+	"name": "Wheat City Derby Angels",
+	"coordinates": [142.447111, -36.230455],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/wheatcityderbyangels/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "wheat_city.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
 	"name": "Wheels of Mass Destruction",
 	"coordinates": [-1.923557, 52.471513],
 	"country": null,
@@ -6306,11 +6501,11 @@ league_data=[{
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
-	"link": null,
+	"link": "https://www.facebook.com/rollerderbyrussia",
 	"link_2": null,
 	"fts_link": null,
 	"fts_rank": null,
-	"logo_path": null,
+	"logo_path": "white_night.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{
@@ -6461,6 +6656,36 @@ league_data=[{
 	"fts_link": null,
 	"fts_rank": null,
 	"logo_path": null,
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Yokosuka Sushi Rollers",
+	"coordinates": [139.671226, 35.277272],
+	"country": null,
+	"disbanded": null,
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/yokosukasushirollersnew/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "sushi_rollers.jpg",
+	"year_established": null,
+	"year_disbanded": null
+},{
+	"name": "Yokota Roller Derby",
+	"coordinates": [139.341575, 35.740143],
+	"country": null,
+	"disbanded": "true",
+	"juniors": null,
+	"juniors_exclusive": null,
+	"wftda_exclusive": null,
+	"link": "https://www.facebook.com/YokotaRollerDerby/",
+	"link_2": null,
+	"fts_link": null,
+	"fts_rank": null,
+	"logo_path": "yokota.jpeg",
 	"year_established": null,
 	"year_disbanded": null
 },{

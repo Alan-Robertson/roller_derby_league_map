@@ -264,7 +264,10 @@ def main(args):
     synch_logos(leagues)
 
     dump_pseudo_json(leagues, 'league_data.js')
+    print("Updated league_data.js")
     dump_geojson(leagues, 'data_out.geojson')
+    print("Updated data_out.geojson")
+
 
 
 if __name__ == '__main__':

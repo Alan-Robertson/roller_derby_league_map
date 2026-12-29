@@ -506,6 +506,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.482703,
+          13.730756
+        ]
+      },
+      "properties": {
+        "name": "Bangkok Roller Derby",
+        "link": "https://web.archive.org/web/20260916112912/https://bangkokrollerderby.weebly.com/",
+        "disbanded": "true",
+        "logo_path": "bangkok.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.480931,
           53.553067
         ]
@@ -731,6 +747,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          116.356149,
+          39.881316
+        ]
+      },
+      "properties": {
+        "name": "Beijing Roller Derby",
+        "disbanded": "true",
+        "link": "https://beijingrollerderby.tumblr.com/",
+        "logo_path": "beijing.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.994288,
           54.618095
         ]
@@ -924,6 +956,21 @@
         "logo_path": "292804177_456270559834755_7919399403879583440_n.jpg",
         "year_established": null,
         "year_disbanded": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.885701,
+          -23.57917
+        ]
+      },
+      "properties": {
+        "name": "Blackwater Roll Her Derby",
+        "link": "https://blackwater-roll-her-derby.blogspot.com/",
+        "logo_path": "blackwater.jpg"
       }
     },
     {
@@ -1724,6 +1771,22 @@
         "logo_path": "cc.png",
         "year_established": null,
         "year_disbanded": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.473347,
+          -33.075117
+        ]
+      },
+      "properties": {
+        "name": "Central Coast Roller Girls",
+        "disbanded": "true",
+        "link": "https://web.archive.org/web/20150228021551/https://centralcoastrollergirls.com.au/",
+        "logo_path": "central_coast_roller_girls.jpg"
       }
     },
     {
@@ -2774,6 +2837,21 @@
         "logo_path": "Bombshell-colour.png",
         "year_established": null,
         "year_disbanded": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.23949,
+          -23.63549
+        ]
+      },
+      "properties": {
+        "name": "Emerald Roller Girls",
+        "logo_path": "emerald_roller_girls.jpg",
+        "disbanded": "true"
       }
     },
     {
@@ -3906,6 +3984,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.17507,
+          22.308094
+        ]
+      },
+      "properties": {
+        "name": "Hong Kong Roller Derby League",
+        "link": "https://www.facebook.com/hongkongrollerderby/",
+        "fts_link": "https://www.flattrackstats.com/teams/hong-kong-roller-derby/",
+        "logo_path": "hong_kong.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.540543,
           53.801259
         ]
@@ -4763,7 +4857,6 @@
       "properties": {
         "name": "Little Brisbane Roller Girls",
         "country": null,
-        "disbanded": true,
         "juniors": null,
         "juniors_exclusive": true,
         "wftda_exclusive": null,
@@ -4773,7 +4866,8 @@
         "fts_rank": null,
         "logo_path": null,
         "year_established": null,
-        "year_disbanded": null
+        "year_disbanded": null,
+        "disbanded": "false"
       }
     },
     {
@@ -6081,8 +6175,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.575787,
-          -28.635902
+          153.282534,
+          -28.810409
         ]
       },
       "properties": {
@@ -7181,6 +7275,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.02782,
+          37.621226
+        ]
+      },
+      "properties": {
+        "name": "Republic of Korea Derby",
+        "link": "https://www.facebook.com/ROKD2/",
+        "disbanded": "true"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.269182,
           55.843226
         ]
@@ -7981,6 +8090,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          145.424774,
+          -17.011289
+        ]
+      },
+      "properties": {
+        "name": "Savannah Roller Derby Club",
+        "link": "https://www.facebook.com/savannahrollerderby/",
+        "logo_path": "savannah_mareebra.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.034779,
           47.800597
         ]
@@ -8049,6 +8173,22 @@
         "logo_path": "SRT-1_0.png",
         "year_established": null,
         "year_disbanded": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.383602,
+          31.084408
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Roller Derby",
+        "link": "https://shanghairollerderby.tumblr.com/",
+        "disbanded": "true",
+        "logo_path": "shanghai.jpg"
       }
     },
     {
@@ -9231,6 +9371,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          151.948083,
+          -27.609097
+        ]
+      },
+      "properties": {
+        "name": "Toowoomba Mens Roller Derby",
+        "fts_link": "https://flattrackstats.com/teams/toowoomba-mens-roller-derby/",
+        "link": "https://www.facebook.com/toowoombamens.rollerderby/about"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           146.777057,
           -19.266586
         ]
@@ -10292,11 +10447,11 @@
         "juniors": null,
         "juniors_exclusive": null,
         "wftda_exclusive": null,
-        "link": null,
+        "link": "https://www.facebook.com/rollerderbyrussia",
         "link_2": null,
         "fts_link": null,
         "fts_rank": null,
-        "logo_path": null,
+        "logo_path": "white_night.jpeg",
         "year_established": null,
         "year_disbanded": null
       }
@@ -10556,45 +10711,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.424774,
-          -17.011289
+          138.630355,
+          -34.962509
         ]
       },
       "properties": {
-        "name": "Savannah Roller Derby Club",
-        "link": "https://www.facebook.com/savannahrollerderby/",
-        "logo_path": "savannah_mareebra.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.885701,
-          -23.57917
-        ]
-      },
-      "properties": {
-        "name": "Blackwater Roll Her Derby",
-        "link": "https://blackwater-roll-her-derby.blogspot.com/",
-        "logo_path": "blackwater.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.482703,
-          13.730756
-        ]
-      },
-      "properties": {
-        "name": "Bangkok Roller Derby",
-        "link": "https://web.archive.org/web/20260916112912/https://bangkokrollerderby.weebly.com/",
+        "name": "Brawl'n Matildas Roller Derby",
         "disbanded": "true",
-        "logo_path": "bangkok.jpeg"
+        "link": "https://www.facebook.com/BrawlnMatildasRollerDerby",
+        "logo_path": "brawling_matildas.jpeg"
       }
     },
     {
@@ -10602,13 +10727,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.02782,
-          37.621226
+          135.758882,
+          34.995039
         ]
       },
       "properties": {
-        "name": "Republic of Korea Derby",
-        "link": "https://www.facebook.com/ROKD2/",
+        "name": "Kyoto Roller Derby",
+        "disbanded": "true",
+        "link": "https://www.facebook.com/kyotorollerderbyjapan/",
+        "logo_path": "kyoto.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.203275,
+          -36.71664
+        ]
+      },
+      "properties": {
+        "name": "Horsham Roller Derby",
+        "disbanded": "true",
+        "link": "https://www.facebook.com/horshamrollerderby"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.050266,
+          -38.224537
+        ]
+      },
+      "properties": {
+        "name": "Mornington Peninsular Roller Derby Club",
+        "fts_link": "https://www.flattrackstats.com/teams/mornington-peninsula-roller-derby-club/",
+        "link": "https://web.archive.org/web/20200220075151/http://mprdc.org.au/",
         "disbanded": "true"
       }
     },
@@ -10617,31 +10774,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.17507,
-          22.308094
+          147.091098,
+          -38.11691
         ]
       },
       "properties": {
-        "name": "Hong Kong Roller Derby League",
-        "link": "https://www.facebook.com/hongkongrollerderby/",
-        "fts_link": "https://www.flattrackstats.com/teams/hong-kong-roller-derby/",
-        "logo_path": "hong_kong.jpeg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.383602,
-          31.084408
-        ]
-      },
-      "properties": {
-        "name": "Shanghai Roller Derby",
-        "link": "https://shanghairollerderby.tumblr.com/",
+        "name": "Gippsland Lakes Roller Derby",
         "disbanded": "true",
-        "logo_path": "shanghai.jpg"
+        "link": "https://web.archive.org/web/20221025094551/https://www.gippslandlakesrollerderby.com.au/"
       }
     },
     {
@@ -10649,15 +10789,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.473347,
-          -33.075117
+          142.447111,
+          -36.230455
         ]
       },
       "properties": {
-        "name": "Central Coast Roller Girls",
+        "name": "Wheat City Derby Angels",
         "disbanded": "true",
-        "link": "https://web.archive.org/web/20150228021551/https://centralcoastrollergirls.com.au/",
-        "logo_path": "central_coast_roller_girls.jpg"
+        "link": "https://www.facebook.com/wheatcityderbyangels/",
+        "logo_path": "wheat_city.jpg"
       }
     },
     {
@@ -10665,15 +10805,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.356149,
-          39.881316
+          115.203108,
+          -8.612611
         ]
       },
       "properties": {
-        "name": "Beijing Roller Derby",
+        "name": "Hot Lava Rollers",
         "disbanded": "true",
-        "link": "https://beijingrollerderby.tumblr.com/",
-        "logo_path": "beijing.jpg"
+        "link": "https://www.facebook.com/hotlavarollers/",
+        "logo_path": "hot_lava_rollers.jpeg"
       }
     },
     {
@@ -10681,14 +10821,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.948083,
-          -27.609097
+          166.479939,
+          -22.239306
         ]
       },
       "properties": {
-        "name": "Toowoomba Mens Roller Derby",
-        "fts_link": "https://flattrackstats.com/teams/toowoomba-mens-roller-derby/",
-        "link": "https://www.facebook.com/toowoombamens.rollerderby/about"
+        "name": "Roller Derby Noumea",
+        "disbanded": "true",
+        "link": "https://www.youtube.com/@deathderbycrew8444/videos",
+        "logo_path": "noumea.jpg"
       }
     },
     {
@@ -10696,14 +10837,106 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.23949,
-          -23.63549
+          139.62775,
+          35.448665
         ]
       },
       "properties": {
-        "name": "Emerald Roller Girls",
-        "logo_path": "emerald_roller_girls.jpg",
+        "name": "Kamikaze Badass",
+        "link": "https://kamikazebadassrdjpn.amebaownd.com/",
+        "fts_link": "https://flattrackstats.com/teams/kamikaze-badass-roller-derby-japan/",
         "disbanded": "true"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.379986,
+          40.684183
+        ]
+      },
+      "properties": {
+        "name": "Killa Geishas of Misawa",
+        "link": "https://misawakillageishas.weebly.com/",
+        "fts_link": "https://flattrackstats.com/teams/killa-geishas-of-misawa/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.63767,
+          35.697259
+        ]
+      },
+      "properties": {
+        "name": "Tokyo Derby Dolls",
+        "link": "https://www.facebook.com/TDD.Coach.Danny",
+        "fts_link": "tokyo_derby_dolls.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.671226,
+          35.277272
+        ]
+      },
+      "properties": {
+        "name": "Yokosuka Sushi Rollers",
+        "link": "https://www.facebook.com/yokosukasushirollersnew/",
+        "logo_path": "sushi_rollers.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.341575,
+          35.740143
+        ]
+      },
+      "properties": {
+        "name": "Yokota Roller Derby",
+        "disbanded": "true",
+        "link": "https://www.facebook.com/YokotaRollerDerby/",
+        "logo_path": "yokota.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.986786,
+          37.481891
+        ]
+      },
+      "properties": {
+        "name": "Ash Kickers Sigonella Derby League",
+        "link": "https://www.facebook.com/AshKickersSigonella",
+        "disbanded": "true"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.721896,
+          37.968253
+        ]
+      },
+      "properties": {
+        "name": "Athens Rollaways",
+        "disbanded": "true",
+        "link": "https://www.facebook.com/AthensRollaways"
       }
     }
   ]
