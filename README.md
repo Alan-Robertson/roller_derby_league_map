@@ -36,3 +36,7 @@ Any work in this repo that is my on should be considered to be dual licensed und
 Usage of the works is permitted provided that this instrument is retained with the works, so that any entity that uses the works is notified of this instrument.
 
 DISCLAIMER: THE WORKS ARE WITHOUT WARRANTY.
+
+## AI (dis)-Use
+
+No LLMs, NNs, GANs or other "AI" related models of any sort were used for any code, data collection or anything else what-so-ever.
