@@ -16,7 +16,7 @@ The `conv.py` file contains functions for converting the league data to a python
 ## Work in Progress
 
 - FTS links for New Zealand
-- FTS links for Scotland and Scandinavia
+- FTS links for Scotland
 - South America 
 - Western Europe
 - Update conv.py to use better field hooks
