@@ -3017,7 +3017,7 @@ league_data=[{
 	"name": "Kuopio Roller Derby",
 	"coordinates": [27.666736, 62.893116],
 	"country": null,
-	"disbanded": true,
+	"disbanded": false,
 	"juniors": null,
 	"juniors_exclusive": null,
 	"wftda_exclusive": null,
